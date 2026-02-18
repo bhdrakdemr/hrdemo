@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HRSystem.Application/HRSystem.Application.csproj" />
+    <Project Path="src/HRSystem.Domain/HRSystem.Domain.csproj" />
+    <Project Path="src/HRSystem.Web/HRSystem.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HRSystem.Application.Tests/HRSystem.Application.Tests.csproj" />
+  </Folder>
+</Solution>

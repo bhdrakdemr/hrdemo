@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: hrsystem_db
+    environment:
+      POSTGRES_DB: hrsystem
+      POSTGRES_USER: hrsystem_user
+      POSTGRES_PASSWORD: hrsystem_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - hrsystem_pgdata:/var/lib/postgresql/data
+
+volumes:
+  hrsystem_pgdata:

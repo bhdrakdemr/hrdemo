@@ -1,0 +1,20 @@
+[Oo]bj/
+[Bb]in/
+*.user
+*.userosscache
+*.sln.docstates
+
+# User Secrets
+appsettings.*.json
+
+# EF Core migrations snapshot temp files
+*.suo
+.vs/
+
+# Docker volumes (local only)
+pgdata/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
